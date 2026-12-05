@@ -9,7 +9,7 @@ const menuData = [
         id: "food",
         titolo: "Food",
         icona: "fa-hamburger",
-        nota: "*doppio hamburger / cotoletta + € 2,00",
+        nota: "*doppio hamburger / cotoletta + € 3,00",
         prodotti: [
             {
                 nome: "CLASSIC ROCK",
